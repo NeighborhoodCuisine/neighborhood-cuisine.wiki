@@ -3,7 +3,6 @@
 apiDoc basic example
 
 - [Recipe](#recipe)
-	- [](#)
 	
 
 
